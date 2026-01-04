@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>حجوزاتي</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@emran-alhaddad/saudi-riyal-font/index.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@emran-alhaddad/saudi-riyal-font/index.css" />
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "card-dark": "#1C2632",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "arabic": ["Noto Sans Arabic", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem", // rounded-md (6px)
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111418] dark:text-white transition-colors duration-200">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 flex items-center justify-between border-b border-[#f0f2f4] dark:border-gray-800 bg-white dark:bg-background-dark px-7 py-0 lg:px-[250px] shadow-sm h-[100px]">
+<div class="flex items-center gap-4">
+<div class="text-primary">
+<img src="mc-strategy-logo.png" width="70px;" />
+</div>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-6">
+<a class="text-primary text-sm font-bold" href="#">حجوزاتي</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">الملف الشخصي</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center gap-2 text-sm font-medium text-[#617589] hover:text-[#111418] dark:text-[#9ca3af] dark:hover:text-white">
+<span class="hidden sm:inline">العودة</span>
+<span class="material-symbols-outlined rotate-180 text-xl">arrow_forward</span>
+</button>
+</div>
+</div>
+<button class="md:hidden p-2 text-[#111418] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- Main Layout -->
+<main class="flex-grow layout-container flex flex-col items-center py-8 px-4 md:px-10">
+<div class="layout-content-container flex flex-col max-w-[960px] w-full flex-1 gap-6">
+<!-- Breadcrumbs -->
+<div class="flex items-center gap-2 text-sm">
+<a class="text-[#617589] dark:text-gray-400 font-medium hover:text-primary" href="#">الرئيسية</a>
+<span class="material-symbols-outlined text-[#617589] dark:text-gray-400 !text-sm rotate-180">chevron_right</span>
+<span class="text-[#111418] dark:text-white font-medium">حجوزاتي</span>
+</div>
+<!-- Page Heading -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4 pb-4 border-b border-[#e5e7eb] dark:border-[#2a3441]">
+<div class="flex flex-col gap-2">
+<h1 class="text-[#111418] dark:text-white text-3xl md:text-4xl font-black leading-tight">حجوزاتي</h1>
+<p class="text-[#617589] dark:text-gray-400 text-base">إدارة جميع حجوزاتك الحالية والسابقة وتعديلها بسهولة</p>
+</div>
+<button class="hidden md:flex items-center gap-2 bg-[#eaf4fe] dark:bg-[#1a222d] text-primary px-4 py-2 rounded-lg font-medium hover:bg-[#dbeeff] dark:hover:bg-[#253040] transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+                    حجز جديد
+                </button>
+</div>
+<!-- Tabs -->
+<div class="w-full overflow-x-auto no-scrollbar">
+<div class="flex border-b border-[#dbe0e6] dark:border-[#2a3441] min-w-max">
+<button class="relative flex items-center gap-2 px-6 py-4 text-primary font-bold text-sm border-b-2 border-primary transition-all">
+<span class="material-symbols-outlined">event_upcoming</span>
+                        القادمة
+                        <span class="bg-primary/10 text-primary text-xs px-2 py-0.5 rounded-full">2</span>
+</button>
+<button class="relative flex items-center gap-2 px-6 py-4 text-[#617589] dark:text-gray-400 font-medium text-sm border-b-2 border-transparent hover:text-[#111418] dark:hover:text-white hover:border-[#dbe0e6] transition-all">
+<span class="material-symbols-outlined">check_circle</span>
+                        المكتملة
+                    </button>
+<button class="relative flex items-center gap-2 px-6 py-4 text-[#617589] dark:text-gray-400 font-medium text-sm border-b-2 border-transparent hover:text-[#111418] dark:hover:text-white hover:border-[#dbe0e6] transition-all">
+<span class="material-symbols-outlined">cancel</span>
+                        الملغاة
+                    </button>
+</div>
+</div>
+<!-- Booking Cards List -->
+<div class="flex flex-col gap-4">
+<!-- Card 1: Confirmed / Upcoming -->
+<div class="bg-white dark:bg-[#1a222d] rounded-xl shadow-[0_1px_3px_rgba(0,0,0,0.05)] border border-[#e5e7eb] dark:border-[#2a3441] overflow-hidden hover:shadow-md transition-shadow">
+<div class="flex flex-col md:flex-row">
+<!-- Image Section -->
+<div class="w-full md:w-64 md:min-w-[250px] h-48 md:h-auto relative group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="قاعة صالح كامل" style='background-image: url("mc.jpg");'></div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded-md text-xs font-bold shadow-sm">
+                                #38920
+                            </div>
+</div>
+<!-- Content Section -->
+<div class="flex-1 p-5 md:p-6 flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start w-full">
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight">قاعة صالح كامل </h3>
+<span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 dark:bg-emerald-900/20 px-3 py-1 text-xs font-bold text-emerald-700 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-800">
+<span class="size-1.5 rounded-full bg-emerald-600 dark:bg-emerald-400"></span>
+                                        مؤكد
+                                    </span>
+</div>
+<p class="text-[#617589] dark:text-gray-400 text-sm flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined !text-base">location_on</span>
+                                    مكة المكرمة، مبنى الغرفة، الدور الثاني 
+                                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-6 py-4 border-t border-b border-[#f0f2f4] dark:border-[#2a3441] border-dashed">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/5 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined !text-lg">calendar_month</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-[#617589] dark:text-gray-400">تاريخ الحجز</span>
+<span class="text-sm font-semibold text-[#111418] dark:text-white">09 يناير 2026</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/5 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined !text-lg">schedule</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-[#617589] dark:text-gray-400">الوقت</span>
+<span class="text-sm font-semibold text-[#111418] dark:text-white">04:00 ص - 12:00 م</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-end gap-3 mt-1">
+<button class="flex items-center justify-center h-9 px-4 rounded-lg text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-900/20 text-sm font-medium transition-colors">
+                                    إلغاء الحجز
+                                </button>
+<button class="flex items-center justify-center h-9 px-5 rounded-lg border border-[#dbe0e6] dark:border-[#3a4451] hover:border-primary text-[#111418] dark:text-white hover:text-primary text-sm font-medium transition-colors bg-transparent">
+                                    تعديل
+                                </button>
+<button class="flex items-center justify-center h-9 px-5 rounded-lg bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-all">
+                                    عرض التفاصيل
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Pending / Upcoming -->
+<div class="bg-white dark:bg-[#1a222d] rounded-xl shadow-[0_1px_3px_rgba(0,0,0,0.05)] border border-[#e5e7eb] dark:border-[#2a3441] overflow-hidden hover:shadow-md transition-shadow">
+<div class="flex flex-col md:flex-row">
+<!-- Image Section -->
+<div class="w-full md:w-64 md:min-w-[250px] h-48 md:h-auto relative group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="قاعة مصطفى رضا" style='background-image: url("mc.jpg");'></div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded-md text-xs font-bold shadow-sm">
+                                #38921
+                            </div>
+</div>
+<!-- Content Section -->
+<div class="flex-1 p-5 md:p-6 flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start w-full">
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight">قاعة مصطفى رضا </h3>
+<span class="inline-flex items-center gap-1.5 rounded-full bg-amber-50 dark:bg-amber-900/20 px-3 py-1 text-xs font-bold text-amber-700 dark:text-amber-400 border border-amber-100 dark:border-amber-800">
+<span class="material-symbols-outlined !text-sm">hourglass_empty</span>
+                                        قيد الانتظار
+                                    </span>
+</div>
+<p class="text-[#617589] dark:text-gray-400 text-sm flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined !text-base">location_on</span>
+                                    مكة المكرمة، مبنى الغرفة، الدور الأول
+                                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-6 py-4 border-t border-b border-[#f0f2f4] dark:border-[#2a3441] border-dashed">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/5 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined !text-lg">calendar_month</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-[#617589] dark:text-gray-400">تاريخ الحجز</span>
+<span class="text-sm font-semibold text-[#111418] dark:text-white">22 فبراير 2025</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-primary/5 dark:bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined !text-lg">schedule</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-[#617589] dark:text-gray-400">الوقت</span>
+<span class="text-sm font-semibold text-[#111418] dark:text-white">04:00 ص - 12:00 م</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-end gap-3 mt-1">
+<button class="flex items-center justify-center h-9 px-4 rounded-lg text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-900/20 text-sm font-medium transition-colors">
+                                    إلغاء الطلب
+                                </button>
+<button class="flex items-center justify-center h-9 px-5 rounded-lg bg-primary text-white text-sm font-bold shadow-sm hover:bg-primary/90 transition-all">
+                                    عرض التفاصيل
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Completed / Past -->
+<div class="bg-white dark:bg-[#1a222d] rounded-xl shadow-[0_1px_3px_rgba(0,0,0,0.05)] border border-[#e5e7eb] dark:border-[#2a3441] overflow-hidden opacity-75 hover:opacity-100 transition-all">
+<div class="flex flex-col md:flex-row">
+<!-- Image Section -->
+<div class="w-full md:w-64 md:min-w-[250px] h-48 md:h-auto relative group">
+<div class="absolute inset-0 bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="قاعة G4" style='background-image: url("mc.jpg");'></div>
+<div class="absolute top-3 right-3 bg-white/90 dark:bg-black/80 backdrop-blur-sm px-2 py-1 rounded-md text-xs font-bold shadow-sm">
+                                #38910
+                            </div>
+</div>
+<!-- Content Section -->
+<div class="flex-1 p-5 md:p-6 flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-start w-full">
+<h3 class="text-[#111418] dark:text-white text-xl font-bold leading-tight">قاعة G4</h3>
+<span class="inline-flex items-center gap-1.5 rounded-full bg-gray-100 dark:bg-gray-800 px-3 py-1 text-xs font-bold text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-gray-700">
+<span class="material-symbols-outlined !text-sm">done_all</span>
+                                        مكتمل
+                                    </span>
+</div>
+<p class="text-[#617589] dark:text-gray-400 text-sm flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined !text-base">location_on</span>
+                                    مكة المكرمة، مبنى الغرفة، الدور الأرضي 
+                                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-6 py-4 border-t border-b border-[#f0f2f4] dark:border-[#2a3441] border-dashed">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-gray-500">
+<span class="material-symbols-outlined !text-lg">calendar_month</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-[#617589] dark:text-gray-400">تاريخ الحجز</span>
+<span class="text-sm font-semibold text-[#111418] dark:text-white">10 ديسمبر 2025</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="size-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-gray-500">
+<span class="material-symbols-outlined !text-lg">schedule</span>
+</div>
+<div class="flex flex-col">
+<span class="text-xs text-[#617589] dark:text-gray-400">الوقت</span>
+<span class="text-sm font-semibold text-[#111418] dark:text-white">04:00 ص - 12:00 م</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-end gap-3 mt-1">
+<button class="flex items-center justify-center h-9 px-5 rounded-lg bg-white dark:bg-[#2a3441] border border-[#dbe0e6] dark:border-[#3a4451] hover:border-primary text-[#111418] dark:text-white hover:text-primary text-sm font-medium transition-colors">
+<span class="material-symbols-outlined !text-lg ml-2">receipt_long</span>
+                                    الفاتورة
+                                </button>
+<button class="flex items-center justify-center h-9 px-5 rounded-lg border border-[#dbe0e6] dark:border-[#3a4451] hover:bg-gray-50 dark:hover:bg-[#253040] text-[#111418] dark:text-white text-sm font-bold transition-all">
+                                    حجز مرة أخرى
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex items-center justify-between mt-8 border-t border-[#dbe0e6] dark:border-[#2a3441] pt-4">
+<p class="text-sm text-[#617589] dark:text-gray-400">
+                    عرض <span class="font-bold text-[#111418] dark:text-white">1</span> إلى <span class="font-bold text-[#111418] dark:text-white">3</span> من أصل <span class="font-bold text-[#111418] dark:text-white">12</span> حجز
+                </p>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center size-9 rounded-lg border border-[#dbe0e6] dark:border-[#2a3441] text-[#617589] dark:text-gray-500 opacity-50 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined !text-lg">chevron_right</span>
+</button>
+<button class="flex items-center justify-center size-9 rounded-lg bg-primary text-white font-bold text-sm">1</button>
+<button class="flex items-center justify-center size-9 rounded-lg border border-[#dbe0e6] dark:border-[#2a3441] text-[#111418] dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-[#253040] transition-colors">2</button>
+<button class="flex items-center justify-center size-9 rounded-lg border border-[#dbe0e6] dark:border-[#2a3441] text-[#111418] dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-[#253040] transition-colors">3</button>
+<button class="flex items-center justify-center size-9 rounded-lg border border-[#dbe0e6] dark:border-[#2a3441] text-[#111418] dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-[#253040] transition-colors">
+<span class="material-symbols-outlined !text-lg">chevron_left</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</body></html>

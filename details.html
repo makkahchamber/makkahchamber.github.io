@@ -192,7 +192,7 @@
 <h3 class="text-xl font-bold text-[#111418] dark:text-white">توفر القاعة</h3>
 <div class="flex items-center gap-2">
 <button class="p-1 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full"><span class="material-symbols-outlined">chevron_right</span></button>
-<span class="font-bold text-lg dark:text-white">أكتوبر 2025</span>
+<span class="font-bold text-lg dark:text-white">يناير 2026</span>
 <button class="p-1 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full"><span class="material-symbols-outlined">chevron_left</span></button>
 </div>
 </div>
@@ -211,17 +211,17 @@
 <div class="aspect-square flex items-center justify-center rounded-lg bg-gray-50 dark:bg-gray-800 text-gray-400 cursor-not-allowed">1</div>
 <div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary cursor-pointer transition-colors dark:text-white">2</div>
 <div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary cursor-pointer transition-colors dark:text-white">3</div>
-<div class="aspect-square flex items-center justify-center rounded-lg bg-red-50 dark:bg-red-900/20 text-red-400 cursor-not-allowed decoration-slice line-through">4</div>
+<div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 bg-[linear-gradient(to_bottom,#fee2e2_50%,transparent_50%)] dark:bg-[linear-gradient(to_bottom,rgba(127,29,29,0.4)_50%,transparent_50%)] hover:border-primary cursor-pointer transition-colors dark:text-white">4</div>
 <div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary cursor-pointer transition-colors dark:text-white">5</div>
-<div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary cursor-pointer transition-colors dark:text-white">6</div>
+<div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 bg-[linear-gradient(to_top,#fee2e2_50%,transparent_50%)] dark:bg-[linear-gradient(to_top,rgba(127,29,29,0.4)_50%,transparent_50%)] hover:border-primary cursor-pointer transition-colors dark:text-white">6</div>
 <div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary cursor-pointer transition-colors dark:text-white">7</div>
 <div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary cursor-pointer transition-colors dark:text-white">8</div>
 <div class="aspect-square flex items-center justify-center rounded-lg bg-primary text-white shadow-md font-bold">9</div>
-<div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary cursor-pointer transition-colors dark:text-white">10</div>
+<div class="aspect-square flex items-center justify-center rounded-lg bg-primary text-white shadow-md font-bold">10</div>
 <div class="aspect-square flex items-center justify-center rounded-lg bg-red-50 dark:bg-red-900/20 text-red-400 cursor-not-allowed line-through">11</div>
 <div class="aspect-square flex items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 hover:border-primary hover:text-primary cursor-pointer transition-colors dark:text-white">12</div>
 </div>
-<div class="mt-4 flex gap-4 text-xs">
+<div class="mt-4 flex flex-wrap gap-4 text-xs">
 <div class="flex items-center gap-1">
 <div class="size-3 rounded-full bg-white border border-gray-300"></div>
 <span class="text-gray-600 dark:text-gray-400">متاح</span>
@@ -234,6 +234,14 @@
 <div class="size-3 rounded-full bg-red-50 border border-red-200"></div>
 <span class="text-gray-600 dark:text-gray-400">غير متاح</span>
 </div>
+<div class="flex items-center gap-1">
+<div class="size-3 rounded-full bg-[linear-gradient(to_bottom,#fee2e2_50%,#ffffff_50%)] border border-gray-200"></div>
+<span class="text-gray-600 dark:text-gray-400">صباحاً محجوز</span>
+</div>
+<div class="flex items-center gap-1">
+<div class="size-3 rounded-full bg-[linear-gradient(to_top,#fee2e2_50%,#ffffff_50%)] border border-gray-200"></div>
+<span class="text-gray-600 dark:text-gray-400">مساءً محجوز</span>
+</div>
 </div>
 </div>
 </div>
@@ -245,22 +253,38 @@
 <span class="text-gray-500 dark:text-gray-400">/ ساعة</span>
 </div>
 </div>
-<div class="mb-6 rounded-lg border border-gray-200 dark:border-gray-600 overflow-hidden">
-<div class="border-b border-gray-200 dark:border-gray-600 p-3 hover:bg-gray-50 dark:hover:bg-gray-800 cursor-pointer">
-<label class="block text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">التاريخ</label>
+<div class="grid grid-cols-2 gap-3 mb-4">
+<div class="rounded-lg border border-gray-200 dark:border-gray-600 p-3 hover:bg-gray-50 dark:hover:bg-gray-800 cursor-pointer">
+<label class="block text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">من تاريخ</label>
 <div class="flex items-center justify-between">
-<span class="text-sm font-medium dark:text-white">9 أكتوبر، 2025</span>
-<span class="material-symbols-outlined text-gray-400 text-sm">calendar_month</span>
+<span class="text-sm font-medium dark:text-white">9 يناير</span>
+<span class="material-symbols-outlined text-gray-400 text-sm">calendar_today</span>
 </div>
 </div>
-<div class="grid grid-cols-2">
-<div class="border-l border-gray-200 dark:border-gray-600 p-3 hover:bg-gray-50 dark:hover:bg-gray-800 cursor-pointer">
-<label class="block text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">من</label>
-<span class="text-sm font-medium dark:text-white">09:00 ص</span>
+<div class="rounded-lg border border-gray-200 dark:border-gray-600 p-3 hover:bg-gray-50 dark:hover:bg-gray-800 cursor-pointer">
+<label class="block text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">إلى تاريخ</label>
+<div class="flex items-center justify-between">
+<span class="text-sm font-medium dark:text-white">10 يناير</span>
+<span class="material-symbols-outlined text-gray-400 text-sm">event</span>
 </div>
-<div class="p-3 hover:bg-gray-50 dark:hover:bg-gray-800 cursor-pointer">
-<label class="block text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1">إلى</label>
-<span class="text-sm font-medium dark:text-white">01:00 م</span>
+</div>
+</div>
+<div class="mb-6">
+<label class="block text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-2">الفترة المفضلة</label>
+<div class="grid grid-cols-2 gap-3">
+<div class="relative cursor-pointer">
+<input checked="" class="peer sr-only" id="period_am" name="time_period" type="radio"/>
+<label class="flex flex-col items-center justify-center p-3 rounded-lg border border-gray-200 dark:border-gray-600 bg-white dark:bg-card-dark peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary hover:bg-gray-50 dark:hover:bg-gray-800 transition-all text-gray-600 dark:text-gray-300" for="period_am">
+<span class="material-symbols-outlined mb-1">wb_sunny</span>
+<span class="text-sm font-bold">صباحاً</span>
+</label>
+</div>
+<div class="relative cursor-pointer">
+<input class="peer sr-only" id="period_pm" name="time_period" type="radio"/>
+<label class="flex flex-col items-center justify-center p-3 rounded-lg border border-gray-200 dark:border-gray-600 bg-white dark:bg-card-dark peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary hover:bg-gray-50 dark:hover:bg-gray-800 transition-all text-gray-600 dark:text-gray-300" for="period_pm">
+<span class="material-symbols-outlined mb-1">nights_stay</span>
+<span class="text-sm font-bold">مساءً</span>
+</label>
 </div>
 </div>
 </div>
@@ -300,13 +324,13 @@
 <img alt="Host" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLGNOcpBT1EmW73FQTOJmc6O2NooTCu72QIliinoUDLU470O0B99B-DfeDC4GwUJybG44QTXAafVep_vs7zGtPnJuBopzf8Dkl2HoCwvFkHoPwXS9hizOs4p2DEw-oDIaNj6pfdoyHrMjYi1Xp7tI-BvZZiHEPhqa2zE_zALbj_NmhdvWis2XjByo3BeGTdiRlTMXUYrDo0bJ3AlBz65hhdebHZh7W6GpX3QBPUOevkk7IVTLEbrEf8DiZI9gGcx2ypj2pHomBBDNQ"/>
 </div>
 <div>
-<p class="text-xs text-gray-500 dark:text-gray-400 mb-1">يستضيفه</p>
+<p class="text-xs text-gray-500 dark:text-gray-400 mb-1">الدعم</p>
 <h4 class="font-bold text-[#111418] dark:text-white">مشعل الزايدي</h4>
 <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">انضم في مايو 2025</p>
 </div>
 </div>
 <button class="mt-4 w-full rounded-lg border border-gray-300 dark:border-gray-600 py-2 text-sm font-bold text-gray-700 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">
-                             تواصل مع المضيف
+                             تواصل مع الدعم
                          </button>
 </div>
 </div>
