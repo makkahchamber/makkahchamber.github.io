@@ -70,6 +70,58 @@
 <!-- Main Content -->
 <main class="flex-1 px-4 py-8 md:px-8 lg:px-40">
 <div class="mx-auto max-w-7xl">
+<div class="mb-16 w-full">
+<div class="relative flex items-center justify-between w-full">
+<div class="flex flex-col items-center flex-1 relative group">
+<div class="flex items-center w-full">
+<div class="flex-1"></div> 
+<div class="z-10 flex size-8 sm:size-10 items-center justify-center rounded-full bg-primary text-white shadow-sm transition-colors">
+<span class="material-symbols-outlined text-sm sm:text-base">check</span>
+</div>
+<div class="flex-1 h-1 bg-primary"></div> 
+</div>
+<div class="absolute top-10 sm:top-12 w-32 text-center">
+<p class="text-xs sm:text-sm font-bold text-primary">اختيار القاعة</p>
+</div>
+</div>
+<div class="flex flex-col items-center flex-1 relative group">
+<div class="flex items-center w-full">
+<div class="flex-1 h-1 bg-primary"></div>
+<div class="z-10 flex size-8 sm:size-10 items-center justify-center rounded-full bg-primary text-white shadow-sm transition-colors">
+<span class="material-symbols-outlined text-sm sm:text-base">check</span>
+</div>
+<div class="flex-1 h-1 bg-primary"></div>
+</div>
+<div class="absolute top-10 sm:top-12 w-32 text-center">
+<p class="text-xs sm:text-sm font-bold text-primary">الخدمات اللوجستية</p>
+</div>
+</div>
+<div class="flex flex-col items-center flex-1 relative group">
+<div class="flex items-center w-full">
+<div class="flex-1 h-1 bg-primary"></div>
+<div class="z-10 flex size-8 sm:size-10 items-center justify-center rounded-full border-[3px] border-primary bg-white dark:bg-[#111418] text-primary shadow-sm">
+<span class="font-bold text-sm sm:text-base">3</span>
+</div>
+<div class="flex-1 h-1 bg-[#e5e7eb] dark:bg-[#293038]"></div>
+</div>
+<div class="absolute top-10 sm:top-12 w-32 text-center">
+<p class="text-xs sm:text-sm font-bold text-primary">تأكيد الحجز</p>
+</div>
+</div>
+<div class="flex flex-col items-center flex-1 relative group">
+<div class="flex items-center w-full">
+<div class="flex-1 h-1 bg-[#e5e7eb] dark:bg-[#293038]"></div>
+<div class="z-10 flex size-8 sm:size-10 items-center justify-center rounded-full border-2 border-[#e5e7eb] bg-white dark:bg-[#111418] dark:border-[#293038] text-[#9ca3af] shadow-sm">
+<span class="font-bold text-sm sm:text-base">4</span>
+</div>
+<div class="flex-1"></div>
+</div>
+<div class="absolute top-10 sm:top-12 w-32 text-center">
+<p class="text-xs sm:text-sm font-medium text-[#9ca3af]">الدفع</p>
+</div>
+</div>
+</div>
+</div>
 <!-- Page Heading -->
 <div class="mb-8 flex flex-col gap-2">
 <h1 class="text-3xl font-black leading-tight tracking-[-0.033em] text-[#111418] dark:text-white md:text-4xl">تأكيد الحجز</h1>
@@ -84,101 +136,63 @@
 <span class="flex size-8 items-center justify-center rounded-full bg-primary/10 text-primary">
 <span class="material-symbols-outlined text-lg">person</span>
 </span>
-                                معلومات المستأجر
-                            </h2>
+                            معلومات المستأجر
+                        </h2>
 <div class="grid gap-6 md:grid-cols-2">
 <div class="col-span-2 md:col-span-1">
 <label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="fullName">الاسم الكامل</label>
-<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" id="fullName" placeholder="محمد أحمد" type="text"/>
+<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" id="fullName" placeholder="الاسم الكامل" type="text"/>
 </div>
 <div class="col-span-2 md:col-span-1">
-<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="phone">رقم الجوال</label>
+<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="crNumber">الرقم الموحد / السجل التجاري</label>
+<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" id="crNumber" placeholder="70xxxxxxxx" type="text"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="nationalAddress">شهادة العنوان الوطني</label>
+<input class="w-full rounded-lg border border-[#d1d5db] bg-white p-1.5 text-sm text-[#111418] file:ml-3 file:rounded-md file:border-0 file:bg-primary/10 file:px-4 file:py-1.5 file:text-sm file:font-semibold file:text-primary hover:file:bg-primary/20 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white cursor-pointer" id="nationalAddress" type="file"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="taxCert">الشهادة الضريبية</label>
+<input class="w-full rounded-lg border border-[#d1d5db] bg-white p-1.5 text-sm text-[#111418] file:ml-3 file:rounded-md file:border-0 file:bg-primary/10 file:px-4 file:py-1.5 file:text-sm file:font-semibold file:text-primary hover:file:bg-primary/20 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white cursor-pointer" id="taxCert" type="file"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="iban">رقم الآيبان ( لإسترداد مبلغ التأمين بعد انتهاء المناسبة )</label>
+<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" dir="ltr" id="iban" placeholder="SA..." type="text"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="phone">رقم الهاتف</label>
 <div class="relative">
 <input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white pl-[70px]" dir="ltr" id="phone" placeholder="50xxxxxxx" type="tel"/>
 <div class="absolute inset-y-0 left-0 flex items-center border-r border-[#d1d5db] bg-gray-50 px-3 text-sm text-[#617589] dark:border-[#374151] dark:bg-[#1f2937] dark:text-[#9ca3af]">
-                                            +966
-                                        </div>
+                                        +966
+                                    </div>
 </div>
 </div>
-<div class="col-span-2">
+<div class="col-span-2 md:col-span-1">
 <label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="email">البريد الإلكتروني</label>
 <input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" id="email" placeholder="example@mail.com" type="email"/>
+</div>
+<div class="col-span-2 md:col-span-1">
+<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white" for="entityName">اسم الجهة أو المنشأة</label>
+<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" id="entityName" placeholder="اسم الجهة" type="text"/>
 </div>
 </div>
 </section>
 <!-- Payment Section -->
-<section class="rounded-xl bg-white p-6 shadow-[0_0_4px_rgba(0,0,0,0.05)] dark:bg-[#1a222c] dark:shadow-none border border-[#e5e7eb] dark:border-[#293038]">
-<h2 class="mb-6 flex items-center gap-3 text-xl font-bold text-[#111418] dark:text-white">
-<span class="flex size-8 items-center justify-center rounded-full bg-primary/10 text-primary">
-<span class="material-symbols-outlined text-lg">payments</span>
-</span>
-                                طريقة الدفع
-                            </h2>
-<!-- Payment Methods Tabs -->
-<div class="mb-6 grid grid-cols-3 gap-3">
-<label class="cursor-pointer">
-<input checked="" class="peer sr-only" name="payment_method" type="radio"/>
-<div class="flex flex-col items-center justify-center gap-2 rounded-lg border border-[#d1d5db] bg-white p-4 text-center transition-all hover:bg-gray-50 peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary dark:border-[#374151] dark:bg-[#111418] dark:hover:bg-[#1f2937] dark:peer-checked:bg-primary/10">
-<span class="material-symbols-outlined text-2xl">credit_card</span>
-<span class="text-sm font-medium">بطاقة ائتمان</span>
-</div>
-</label>
-<label class="cursor-pointer">
-<input class="peer sr-only" name="payment_method" type="radio"/>
-<div class="flex flex-col items-center justify-center gap-2 rounded-lg border border-[#d1d5db] bg-white p-4 text-center transition-all hover:bg-gray-50 peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary dark:border-[#374151] dark:bg-[#111418] dark:hover:bg-[#1f2937] dark:peer-checked:bg-primary/10">
-<span class="material-symbols-outlined text-2xl">account_balance_wallet</span>
-<span class="text-sm font-medium">مدى</span>
-</div>
-</label>
-<label class="cursor-pointer">
-<input class="peer sr-only" name="payment_method" type="radio"/>
-<div class="flex flex-col items-center justify-center gap-2 rounded-lg border border-[#d1d5db] bg-white p-4 text-center transition-all hover:bg-gray-50 peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary dark:border-[#374151] dark:bg-[#111418] dark:hover:bg-[#1f2937] dark:peer-checked:bg-primary/10">
-<span class="material-symbols-outlined text-2xl">phone_iphone</span>
-<span class="text-sm font-medium">أبل باي</span>
-</div>
-</label>
-</div>
-<!-- Card Details Form -->
-<div class="space-y-4 rounded-lg bg-gray-50 p-4 dark:bg-[#111418]/50 border border-transparent dark:border-[#293038]">
-<div>
-<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white">رقم البطاقة</label>
-<div class="relative">
-<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 pl-10 text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" dir="ltr" placeholder="0000 0000 0000 0000" type="text"/>
-<span class="material-symbols-outlined absolute left-3 top-2.5 text-[#9ca3af]">credit_card</span>
-</div>
-</div>
-<div class="grid grid-cols-2 gap-4">
-<div>
-<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white">تاريخ الانتهاء</label>
-<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-center text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" dir="ltr" placeholder="MM/YY" type="text"/>
-</div>
-<div>
-<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white">رمز التحقق (CVC)</label>
-<div class="relative">
-<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-center text-sm text-[#111418] placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" dir="ltr" placeholder="123" type="text"/>
-<span class="material-symbols-outlined absolute left-3 top-2.5 text-base text-[#9ca3af]">help</span>
-</div>
-</div>
-</div>
-<div>
-<label class="mb-2 block text-sm font-medium text-[#111418] dark:text-white">الاسم على البطاقة</label>
-<input class="w-full rounded-lg border border-[#d1d5db] bg-white px-4 py-2.5 text-sm text-[#111418] uppercase placeholder:text-[#9ca3af] focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary dark:border-[#374151] dark:bg-[#111418] dark:text-white" dir="ltr" placeholder="MOHAMMED AHMED" type="text"/>
-</div>
-</div>
-</section>
+
 <div class="flex items-center gap-3">
 <input class="size-4 rounded border-gray-300 text-primary focus:ring-primary dark:border-gray-600 dark:bg-gray-700" id="terms" type="checkbox"/>
 <label class="text-sm text-[#617589] dark:text-[#9ca3af]" for="terms">أوافق على <a class="text-primary hover:underline" href="#">الشروط والأحكام</a> وسياسة الإلغاء.</label>
 </div>
-<button class="flex h-12 w-full items-center justify-center rounded-xl bg-primary px-6 text-base font-bold text-white shadow-md transition-all hover:bg-[#0f67be] hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-[#101922]">
-                            تأكيد ودفع 5750  <span class="icon-saudi_riyal_new mr-1"></span>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex h-12 w-full items-center justify-center rounded-xl border border-[#d1d5db] bg-white px-6 text-base font-bold text-[#111418] shadow-sm transition-all hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-[#d1d5db] focus:ring-offset-2 dark:border-[#374151] dark:bg-[#1a222c] dark:text-white dark:hover:bg-[#293038] dark:focus:ring-offset-[#101922]">
+                             <span class="material-symbols-outlined rotate-180 text-xl">arrow_back</span> السابق 
                         </button>
-<div class="flex justify-center gap-6 text-[#9ca3af] grayscale opacity-70">
-<div class="flex items-center gap-1">
-<span class="material-symbols-outlined text-sm">lock</span>
-<span class="text-xs">دفع آمن ومحمي</span>
+<button class="flex h-12 w-full items-center justify-center rounded-xl bg-primary px-6 text-base font-bold text-white shadow-md transition-all hover:bg-[#0f67be] hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-[#101922]">
+                           صفحة الدفع
+                        </button>
 </div>
-</div>
+
 </div>
 <!-- Left Column: Summary (Sidebar) -->
 <div class="lg:col-span-4">
@@ -218,6 +232,21 @@
 </div>
 </div>
 <div class="my-2 h-px bg-[#f0f2f4] dark:bg-[#293038]"></div>
+<div class="flex flex-col gap-3">
+<h4 class="text-sm font-bold text-[#111418] dark:text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">inventory_2</span>
+        الخدمات المختارة
+    </h4>
+<div class="flex justify-between text-sm px-1">
+<span class="text-[#617589] dark:text-[#9ca3af]">بوفيه مفتوح فاخر (100 شخص)</span>
+<span class="font-medium text-[#111418] dark:text-white">15000 <span class="icon-saudi_riyal_new mr-1"></span>
+</div>
+<div class="flex justify-between text-sm px-1">
+<span class="text-[#617589] dark:text-[#9ca3af]">طاقم ضيافة وتنظيم</span>
+<span class="font-medium text-[#111418] dark:text-white">1000 <span class="icon-saudi_riyal_new mr-1"></span>
+</div>
+</div>
+<div class="my-2 h-px bg-[#f0f2f4] dark:bg-[#293038]"></div>
 <!-- Price Breakdown -->
 <div class="flex flex-col gap-2">
 <div class="flex justify-between text-sm">
@@ -225,12 +254,16 @@
 <span class="font-medium text-[#111418] dark:text-white">5000 <span class="icon-saudi_riyal_new mr-1"></span>
 </div>
 <div class="flex justify-between text-sm">
-<span class="text-[#617589] dark:text-[#9ca3af]">الضريبة (١٥٪)</span>
-<span class="font-medium text-[#111418] dark:text-white">750 <span class="icon-saudi_riyal_new mr-1"></span>
+<span class="text-[#617589] dark:text-[#9ca3af]">إجمالي الخدمات </span>
+<span class="font-medium text-[#111418] dark:text-white">16000 <span class="icon-saudi_riyal_new mr-1"></span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-[#617589] dark:text-[#9ca3af]">الضريبة (15%)</span>
+<span class="font-medium text-[#111418] dark:text-white">3150 <span class="icon-saudi_riyal_new mr-1"></span>
 </div>
 <div class="mt-2 flex items-center justify-between rounded-lg bg-primary/5 p-3 dark:bg-primary/10">
 <span class="font-bold text-primary">الإجمالي</span>
-<span class="font-bold text-primary text-lg">5750 <span class="icon-saudi_riyal_new mr-1"></span>
+<span class="font-bold text-primary text-lg">24150 <span class="icon-saudi_riyal_new mr-1"></span>
 </div>
 </div>
 </div>
